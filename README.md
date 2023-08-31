@@ -6,7 +6,7 @@ Professor: Brendan David-John
 
 ## Overview
 
-In this programming assignment, you are going to complete the second step towards building our renderer: the mesh module. As discussed in class, our renderer is going to be composed of several independent modules. The mesh module is responsible for definining mesh data as a collection of triangles represented via vertices and faces and for implementing relevant transformations in the rendering pipeline. Specifically, it will provide a class called `Mesh` that can load an stl file and define a simple cube consisting of 6 faces containing 2 triangles each. Please read the entire document before starting the assignment.
+In this programming assignment, you are going to complete the second step towards building our renderer: the mesh module. As discussed in class, our renderer is going to be composed of several independent modules. The mesh module is responsible for definining mesh data as a collection of triangles represented via vertices and faces and for implementing relevant transformations in the rendering pipeline. Specifically, it will provide a class called `Mesh` that can load an stl file. An stl file for a simple unit cube consisting of 6 faces with 2 triangles each is provided. Please read the entire document before starting the assignment.
 
 
 ## Instructions
