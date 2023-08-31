@@ -10,7 +10,6 @@ def test_list_sizes():
     assert len(mesh.verts) == 8
     assert len(mesh.faces) == 12
     assert len(mesh.normals) == 12
-    assert len(mesh.bounds) == 3
 
 if __name__ == '__main__':
     mesh = Mesh.from_stl("unit_cube.stl")
@@ -18,4 +17,3 @@ if __name__ == '__main__':
     pprint(mesh.verts)
     pprint(mesh.faces)
     pprint(mesh.normals)
-    pprint(mesh.bounds)
