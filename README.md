@@ -11,9 +11,9 @@ In this programming assignment, you are going to complete the second step toward
 
 ## Instructions
 
-For this assignment, you will create a python file called `mesh.py`, and within that file there will be a class called `Mesh`. `Mesh` needs to be implemented as detailed below. Now that we know how to display a buffer of pixel values on the screen, we need to start implement the processing pipeline for 3D objects to eventually shade and display them. In this assignment we make use of printed numeric checks on known transforms to validate solutions, as true visual validation is not possible until we have methods to shade objects in our raster renderer.
+For this assignment, you will create a python file called `mesh.py`, and within that file there will be a class called `Mesh`. `Mesh` needs to be implemented as detailed below. Now that we know how to display a buffer of pixel values on the screen, we need to start implement the processing pipeline for 3D objects to eventually shade and display them. In this assignment we make use of printed numeric checks on known meshes to validate solutions, as true visual validation is not possible until we have methods to shade objects in our raster renderer.
 
-Hint: this might be a good time to introduce a helper class for necessary mathematical structures such as 3D vectors.
+*Hint*: this might be a good time to introduce a helper class for necessary mathematical structures such as 3D vectors.
 
 ### Output
 
@@ -50,7 +50,7 @@ Assignment 2 introduces a requirement for numpy-stl==3.0.1
 List of 3D vertices <x,y,z> for the mesh.
 
 #### `faces`
-List of triangle faces for the mesh, with each face defined as a list of 3 vertex indicies in counter clockwise ordering.
+List of triangle faces for the mesh, with each face defined as a list of 3 vertex indicies into `verts` in counter clockwise ordering.
 
 #### `normals`
 List of 3D face normals for the mesh. The elements of this list correspond to the same triangles defined in `faces`.
@@ -64,17 +64,17 @@ The constructor takes no required arguments.
 This static method takes an stl file as input, initializes an empty Mesh object and populates the `verts`, `faces`, `normals`, and `bounds` member variables. The method returns the populated Mesh object.
 
 ## Extra Credit
-If you wish to receive the 1 extra credit point, you can create a program that uses the `Mesh` class to compute and print the spatial bounds in each dimension of an input stl file. This should be done in a separate file called `extracredit.py`. You must use the `Mesh` class and the methods you implemented earlier. When run with python, extracredit.py should print the minimum x, maximum x, minimum y, maximum y, minimum z, and maximum z of a specific stl file. The process to generate the stl file yourself is detailed below. This is something that you may want to implement in the future if you are interested in implementing spatial data structures such as a Boundary Volume Hierarchy.
+If you wish to receive the 1 extra credit point, you can create a program that uses the `Mesh` class to compute and print the spatial bounds in each dimension of an input stl file. This should be done in a separate file called `extracredit.py`. You must use the `Mesh` class and the methods you implemented earlier. When run with python, `extracredit.py` should print the minimum x, maximum x, minimum y, maximum y, minimum z, and maximum z of a specific stl file. The process to generate the stl file yourself is detailed below. This is something that you may want to implement in the future if you are interested in implementing spatial data structures such as a Boundary Volume Hierarchy.
 
 Steps to generate an stl file for [Suzanne](https://www.dummies.com/article/technology/software/animation-software/blender/meet-suzanne-the-blender-monkey-142918/), Blender's iconic monkey face.
 - Load a blank scene in Blender: Open Blender, create a new General file. Hit the delete key to delete the default cube in the scene. 
 - Load the Suzanne mesh: Add an object to the scene (shift + a command) and select Mesh\Monkey.
 - Export mesh as stl: Select File\Export\.stl. *important* be sure to check the Selection Only box on the right-side of the pop-up, listed under Include. Save this to your repo with a name like 'suzanne.stl'.
 
-The printed bound values (be sure to print all three dimensions) from `extracredit.py` will be compared to the correct values for Suzanne to receive extra credit.
+Using the Suzanne stl file print the bound values (be sure to print all three dimensions) with `extracredit.py`. The output will be compared to the correct values for the mesh to receive extra credit.
 
 ## Rubric
-There are 10 points (XX with extra credit) for this assignment:
+There are 10 points (11 with extra credit) for this assignment:
 - *1 pts*: pytest test_from_stl passed without raising an exception
 - *1 pts*: pytest test_list_sizes passed
 - *4 pts*: Printed verts, faces, and normals values match expected output (see above)	
