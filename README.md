@@ -1,9 +1,5 @@
 # Programming Assignment 2
 
-Class: CS 4204 (Computer Graphics), Fall 2023
-
-Professor: Brendan David-John
-
 ## Overview
 
 In this programming assignment, you are going to complete the second step towards building our renderer: the mesh module. As discussed in class, our renderer is going to be composed of several independent modules. The mesh module is responsible for definining mesh data as a collection of triangles represented via vertices and faces and for implementing relevant transformations in the rendering pipeline. Specifically, it will provide a class called `Mesh` that can load an stl file. An stl file for a simple unit cube consisting of 6 faces with 2 triangles each is provided. Please read the entire document before starting the assignment.
@@ -68,8 +64,8 @@ If you wish to receive the 1 extra credit point, you can create a program that u
 
 Steps to generate an stl file for [Suzanne](https://www.dummies.com/article/technology/software/animation-software/blender/meet-suzanne-the-blender-monkey-142918/), Blender's iconic monkey face.
 - Load a blank scene in Blender: Open Blender, create a new General file. Hit the delete key to delete the default cube in the scene. 
-- Load the Suzanne mesh: Add an object to the scene (shift + a command) and select Mesh\Monkey.
-- Export mesh as stl: Select File\Export\.stl. *important* be sure to check the Selection Only box on the right-side of the pop-up, listed under Include. Save this to your repo with a name like 'suzanne.stl'.
+- Load the Suzanne mesh: Add an mesh object to the scene and select Mesh\Monkey.
+- Export mesh as stl: Select File\Export\.stl. *important* be sure to check the Selection Only box on the right-side of the pop-up, listed under Include. Save this to your repo with a name like 'suzanne.stl'. Select the "ASCII" varient if you want to manually inspect the file.
 
 Using the Suzanne stl file print the bound values (be sure to print all three dimensions) with `extracredit.py`. The output will be compared to the correct values for the mesh to receive extra credit.
 
