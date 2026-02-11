@@ -36,7 +36,7 @@ Each assignment will include a requirements.txt file that includes the python pa
 pip install -r requirements.txt
 ```
 
-Assignment 2 introduces a requirement for numpy-stl==3.0.1 
+Assignment 2 introduces a requirement for numpy-stl
 
 ## The Mesh Class
 
